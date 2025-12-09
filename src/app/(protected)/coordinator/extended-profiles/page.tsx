@@ -1,0 +1,10 @@
+export default function Page() {
+  return (
+    <div>
+      <h1 className="text-xl font-semibold">Hồ sơ mở rộng</h1>
+      <p className="mt-2 text-sm text-slate-600">
+        Skeleton page cho flow extended profiles.
+      </p>
+    </div>
+  );
+}
